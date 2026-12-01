@@ -1,0 +1,532 @@
+[
+ {
+  "card_id": "S-01",
+  "zip_name": "S-01.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/S-01.zip"
+ },
+ {
+  "card_id": "B-01",
+  "zip_name": "B-01.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/B-01.zip"
+ },
+ {
+  "card_id": "S-02",
+  "zip_name": "S-02.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/S-02.zip"
+ },
+ {
+  "card_id": "D-01",
+  "zip_name": "D-01.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/D-01.zip"
+ },
+ {
+  "card_id": "D-19",
+  "zip_name": "D-19.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/D-19.zip"
+ },
+ {
+  "card_id": "S-03",
+  "zip_name": "S-03.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/S-03.zip"
+ },
+ {
+  "card_id": "D-02",
+  "zip_name": "D-02.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/D-02.zip"
+ },
+ {
+  "card_id": "D-26",
+  "zip_name": "D-26.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/D-26.zip"
+ },
+ {
+  "card_id": "B-19",
+  "zip_name": "B-19.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/B-19.zip"
+ },
+ {
+  "card_id": "D-28",
+  "zip_name": "D-28.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/D-28.zip"
+ },
+ {
+  "card_id": "B-24",
+  "zip_name": "B-24.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/B-24.zip"
+ },
+ {
+  "card_id": "D-29",
+  "zip_name": "D-29.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/D-29.zip"
+ },
+ {
+  "card_id": "B-02",
+  "zip_name": "B-02.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/B-02.zip"
+ },
+ {
+  "card_id": "S-23",
+  "zip_name": "S-23.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/S-23.zip"
+ },
+ {
+  "card_id": "D-03",
+  "zip_name": "D-03.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/D-03.zip"
+ },
+ {
+  "card_id": "D-04",
+  "zip_name": "D-04.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/D-04.zip"
+ },
+ {
+  "card_id": "D-05",
+  "zip_name": "D-05.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/D-05.zip"
+ },
+ {
+  "card_id": "S-20",
+  "zip_name": "S-20.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/S-20.zip"
+ },
+ {
+  "card_id": "D-30",
+  "zip_name": "D-30.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/D-30.zip"
+ },
+ {
+  "card_id": "B-23",
+  "zip_name": "B-23.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/B-23.zip"
+ },
+ {
+  "card_id": "S-10",
+  "zip_name": "S-10.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/S-10.zip"
+ },
+ {
+  "card_id": "D-27",
+  "zip_name": "D-27.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/D-27.zip"
+ },
+ {
+  "card_id": "B-37",
+  "zip_name": "B-37.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/B-37.zip"
+ },
+ {
+  "card_id": "S-15",
+  "zip_name": "S-15.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/S-15.zip"
+ },
+ {
+  "card_id": "S-19",
+  "zip_name": "S-19.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/S-19.zip"
+ },
+ {
+  "card_id": "B-43",
+  "zip_name": "B-43.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/B-43.zip"
+ },
+ {
+  "card_id": "B-03",
+  "zip_name": "B-03.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/B-03.zip"
+ },
+ {
+  "card_id": "B-04",
+  "zip_name": "B-04.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/B-04.zip"
+ },
+ {
+  "card_id": "D-15",
+  "zip_name": "D-15.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/D-15.zip"
+ },
+ {
+  "card_id": "B-41",
+  "zip_name": "B-41.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/B-41.zip"
+ },
+ {
+  "card_id": "S-04",
+  "zip_name": "S-04.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/S-04.zip"
+ },
+ {
+  "card_id": "B-29",
+  "zip_name": "B-29.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/B-29.zip"
+ },
+ {
+  "card_id": "B-05",
+  "zip_name": "B-05.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/B-05.zip"
+ },
+ {
+  "card_id": "S-28",
+  "zip_name": "S-28.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/S-28.zip"
+ },
+ {
+  "card_id": "D-34",
+  "zip_name": "D-34.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/D-34.zip"
+ },
+ {
+  "card_id": "B-35",
+  "zip_name": "B-35.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/B-35.zip"
+ },
+ {
+  "card_id": "B-36",
+  "zip_name": "B-36.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/B-36.zip"
+ },
+ {
+  "card_id": "D-32",
+  "zip_name": "D-32.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/D-32.zip"
+ },
+ {
+  "card_id": "S-17",
+  "zip_name": "S-17.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/S-17.zip"
+ },
+ {
+  "card_id": "B-18",
+  "zip_name": "B-18.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/B-18.zip"
+ },
+ {
+  "card_id": "B-06",
+  "zip_name": "B-06.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/B-06.zip"
+ },
+ {
+  "card_id": "B-16",
+  "zip_name": "B-16.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/B-16.zip"
+ },
+ {
+  "card_id": "S-22",
+  "zip_name": "S-22.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/S-22.zip"
+ },
+ {
+  "card_id": "B-07",
+  "zip_name": "B-07.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/B-07.zip"
+ },
+ {
+  "card_id": "B-40",
+  "zip_name": "B-40.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/B-40.zip"
+ },
+ {
+  "card_id": "B-08",
+  "zip_name": "B-08.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/B-08.zip"
+ },
+ {
+  "card_id": "D-22",
+  "zip_name": "D-22.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/D-22.zip"
+ },
+ {
+  "card_id": "B-42",
+  "zip_name": "B-42.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/B-42.zip"
+ },
+ {
+  "card_id": "S-13",
+  "zip_name": "S-13.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/S-13.zip"
+ },
+ {
+  "card_id": "S-12",
+  "zip_name": "S-12.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/S-12.zip"
+ },
+ {
+  "card_id": "S-21",
+  "zip_name": "S-21.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/S-21.zip"
+ },
+ {
+  "card_id": "B-34",
+  "zip_name": "B-34.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/B-34.zip"
+ },
+ {
+  "card_id": "S-05",
+  "zip_name": "S-05.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/S-05.zip"
+ },
+ {
+  "card_id": "D-35",
+  "zip_name": "D-35.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/D-35.zip"
+ },
+ {
+  "card_id": "B-09",
+  "zip_name": "B-09.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/B-09.zip"
+ },
+ {
+  "card_id": "D-23",
+  "zip_name": "D-23.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/D-23.zip"
+ },
+ {
+  "card_id": "S-18",
+  "zip_name": "S-18.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/S-18.zip"
+ },
+ {
+  "card_id": "S-26",
+  "zip_name": "S-26.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/S-26.zip"
+ },
+ {
+  "card_id": "D-21",
+  "zip_name": "D-21.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/D-21.zip"
+ },
+ {
+  "card_id": "B-17",
+  "zip_name": "B-17.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/B-17.zip"
+ },
+ {
+  "card_id": "S-16",
+  "zip_name": "S-16.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/S-16.zip"
+ },
+ {
+  "card_id": "S-24",
+  "zip_name": "S-24.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/S-24.zip"
+ },
+ {
+  "card_id": "B-33",
+  "zip_name": "B-33.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/B-33.zip"
+ },
+ {
+  "card_id": "D-06",
+  "zip_name": "D-06.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/D-06.zip"
+ },
+ {
+  "card_id": "B-38",
+  "zip_name": "B-38.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/B-38.zip"
+ },
+ {
+  "card_id": "B-10",
+  "zip_name": "B-10.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/B-10.zip"
+ },
+ {
+  "card_id": "D-08",
+  "zip_name": "D-08.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/D-08.zip"
+ },
+ {
+  "card_id": "D-09",
+  "zip_name": "D-09.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/D-09.zip"
+ },
+ {
+  "card_id": "S-27",
+  "zip_name": "S-27.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/S-27.zip"
+ },
+ {
+  "card_id": "D-10",
+  "zip_name": "D-10.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/D-10.zip"
+ },
+ {
+  "card_id": "S-06",
+  "zip_name": "S-06.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/S-06.zip"
+ },
+ {
+  "card_id": "S-07",
+  "zip_name": "S-07.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/S-07.zip"
+ },
+ {
+  "card_id": "D-07",
+  "zip_name": "D-07.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/D-07.zip"
+ },
+ {
+  "card_id": "S-25",
+  "zip_name": "S-25.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/S-25.zip"
+ },
+ {
+  "card_id": "S-08",
+  "zip_name": "S-08.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/S-08.zip"
+ },
+ {
+  "card_id": "B-28",
+  "zip_name": "B-28.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/B-28.zip"
+ },
+ {
+  "card_id": "D-18",
+  "zip_name": "D-18.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/D-18.zip"
+ },
+ {
+  "card_id": "D-20",
+  "zip_name": "D-20.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/D-20.zip"
+ },
+ {
+  "card_id": "D-11",
+  "zip_name": "D-11.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/D-11.zip"
+ },
+ {
+  "card_id": "S-09",
+  "zip_name": "S-09.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/S-09.zip"
+ },
+ {
+  "card_id": "B-26",
+  "zip_name": "B-26.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/B-26.zip"
+ },
+ {
+  "card_id": "D-24",
+  "zip_name": "D-24.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/D-24.zip"
+ },
+ {
+  "card_id": "D-12",
+  "zip_name": "D-12.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/D-12.zip"
+ },
+ {
+  "card_id": "B-31",
+  "zip_name": "B-31.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/B-31.zip"
+ },
+ {
+  "card_id": "D-13",
+  "zip_name": "D-13.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/D-13.zip"
+ },
+ {
+  "card_id": "B-39",
+  "zip_name": "B-39.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/B-39.zip"
+ },
+ {
+  "card_id": "D-33",
+  "zip_name": "D-33.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/D-33.zip"
+ },
+ {
+  "card_id": "B-32",
+  "zip_name": "B-32.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/B-32.zip"
+ },
+ {
+  "card_id": "B-11",
+  "zip_name": "B-11.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/B-11.zip"
+ },
+ {
+  "card_id": "B-27",
+  "zip_name": "B-27.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/B-27.zip"
+ },
+ {
+  "card_id": "B-12",
+  "zip_name": "B-12.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/B-12.zip"
+ },
+ {
+  "card_id": "B-13",
+  "zip_name": "B-13.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/B-13.zip"
+ },
+ {
+  "card_id": "D-16",
+  "zip_name": "D-16.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/D-16.zip"
+ },
+ {
+  "card_id": "B-25",
+  "zip_name": "B-25.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/B-25.zip"
+ },
+ {
+  "card_id": "S-11",
+  "zip_name": "S-11.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/S-11.zip"
+ },
+ {
+  "card_id": "B-14",
+  "zip_name": "B-14.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/B-14.zip"
+ },
+ {
+  "card_id": "B-21",
+  "zip_name": "B-21.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/B-21.zip"
+ },
+ {
+  "card_id": "D-31",
+  "zip_name": "D-31.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/D-31.zip"
+ },
+ {
+  "card_id": "S-14",
+  "zip_name": "S-14.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/S-14.zip"
+ },
+ {
+  "card_id": "D-14",
+  "zip_name": "D-14.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/D-14.zip"
+ },
+ {
+  "card_id": "B-15",
+  "zip_name": "B-15.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/B-15.zip"
+ },
+ {
+  "card_id": "B-20",
+  "zip_name": "B-20.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/B-20.zip"
+ },
+ {
+  "card_id": "B-30",
+  "zip_name": "B-30.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/B-30.zip"
+ },
+ {
+  "card_id": "D-17",
+  "zip_name": "D-17.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/D-17.zip"
+ },
+ {
+  "card_id": "D-25",
+  "zip_name": "D-25.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/D-25.zip"
+ },
+ {
+  "card_id": "B-22",
+  "zip_name": "B-22.zip",
+  "download_url": "https://github.com/iceek6/hk-ice-archive/releases/download/originals/B-22.zip"
+ }
+]
